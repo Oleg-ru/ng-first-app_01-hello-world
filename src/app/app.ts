@@ -1,8 +1,10 @@
 import { Component } from '@angular/core';
+import {Home} from './home/home';
+import {NgOptimizedImage} from '@angular/common';
 
 @Component({
   selector: 'app-root',
-  imports: [],
+  imports: [Home, NgOptimizedImage],
   templateUrl: './app.html',
   styleUrl: './app.scss'
 })
