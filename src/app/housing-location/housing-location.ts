@@ -1,11 +1,13 @@
 import {Component, input} from '@angular/core';
 import {HousingLocationInfo} from '../housinglocation';
 import {NgOptimizedImage} from '@angular/common';
+import {RouterLink} from '@angular/router';
 
 @Component({
   selector: 'app-housing-location',
   imports: [
-    NgOptimizedImage
+    NgOptimizedImage,
+    RouterLink
   ],
   templateUrl: './housing-location.html',
   styleUrl: './housing-location.scss',
